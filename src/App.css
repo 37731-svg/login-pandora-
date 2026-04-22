@@ -1,48 +1,112 @@
-.background {
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-container {
+  display: flex;
   height: 100vh;
   width: 100vw;
+}
+
+
+.image-side {
+  flex: 1; 
   background-size: cover;
   background-position: center;
+  display: block;
+}
+
+
+.form-side {
+  flex: 1; 
+  background-color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
 }
 
-
-.overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
+.login-box {
   width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.4); 
-  z-index: 1;
-}
-
-.login-container {
-  position: relative;
-  z-index: 2;
-  background: white;
-  padding: 40px;
-  border-radius: 8px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-  display: flex;
-  flex-direction: column;
-  width: 350px;
+  max-width: 400px;
+  padding: 20px;
   text-align: center;
 }
 
-/* Estilize seus botões e inputs conforme necessário */
-.btn, .entrar {
-  margin: 10px 0;
-  padding: 10px;
-  cursor: pointer;
+.brand-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  letter-spacing: 8px;
+  color: #1a1a1a;
+  margin-bottom: 30px;
 }
 
-.entrar {
-  background-color: #000;
+h3 {
+  text-align: left;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #000000;
+}
+
+.btn-entrar {
+  width: 100%;
+  padding: 12px;
+  background-color: #000000; 
   color: white;
   border: none;
+  border-radius: 6px;
   font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.btn-entrar:hover {
+  background-color: #000000;
+}
+
+.forgot-link {
+  display: block;
+  margin-top: 20px;
+  color: #000000;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  .image-side {
+    display: none; 
+  }
 }
